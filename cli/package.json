@@ -1,0 +1,15 @@
+{
+  "name": "@slackscrub/cli",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Command-line wrapper for slackscrub. (post-MVP)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@slackscrub/core": "*"
+  }
+}
